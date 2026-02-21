@@ -1,0 +1,17 @@
+{
+  "name": "gmaps-geocoder",
+  "version": "1.0.0",
+  "description": "Batch geocoder menggunakan Google Maps search - proses file Excel",
+  "type": "module",
+  "scripts": {
+    "start": "bun geocoder-batch.js",
+    "compile": "bun build --compile geocoder-batch.js --outfile dist/geocoder-batch",
+    "compile:windows": "bun build --compile --target=bun-windows-x64 geocoder-batch.js --outfile dist/geocoder-batch-windows",
+    "compile:linux": "bun build --compile --target=bun-linux-x64 geocoder-batch.js --outfile dist/geocoder-batch-linux",
+    "compile:all": "bun run compile && bun run compile:windows && bun run compile:linux"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "xlsx": "^0.18.5"
+  }
+}

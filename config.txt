@@ -1,0 +1,20 @@
+# ──────────────────────────────────────────────
+# Konfigurasi Geocoder Batch
+# ──────────────────────────────────────────────
+# Letakkan file Excel di folder yang sama dengan
+# aplikasi ini, lalu isi nama filenya di bawah.
+# ──────────────────────────────────────────────
+
+# [WAJIB] Nama file Excel input (di folder yang sama)
+input=data_lokasi.xlsx
+
+# [Opsional] Nama file output. Jika dikosongkan,
+# otomatis diberi nama <input>_geocoded.xlsx
+# output=hasil_geocode.xlsx
+
+# [Opsional] Jeda antar request ke Google (millisecond)
+# Default: 1500 ms. Naikkan jika sering gagal.
+delay=1500
+
+# [Opsional] Indeks sheet Excel (0 = sheet pertama)
+sheet=0
